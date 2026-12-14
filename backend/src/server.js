@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> e71f2d603240980f8593e1ebe3531e3c09bd4136
 import dotenv from "dotenv";
 dotenv.config();
 
