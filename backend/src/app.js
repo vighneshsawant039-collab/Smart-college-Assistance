@@ -7,6 +7,9 @@ import authRoutes from "./routes/auth.route.js";
 import profileRoutes from "./routes/profile.route.js";
 import adminRoutes from "./routes/admin.route.js";
 import healthroutes from "./routes/health.route.js"
+import facultyRoutes from "./routes/faculty.route.js";
+import timetableRoutes from "./routes/timetable.route.js";
+import attendanceRoutes from "./routes/attendance.route.js";
 
 const app = express();
 
@@ -22,6 +25,11 @@ app.use("/api/profile", profileRoutes);
 
 app.use("/api/admin", adminRoutes);
 
+app.use("/api/admin/faculty", facultyRoutes);
+
+app.use("/api/timetable", timetableRoutes);
+
+app.use("/api/attendance", attendanceRoutes);
 app.get("/", (req , res) => {
     res.send("application running succesfull");
 });

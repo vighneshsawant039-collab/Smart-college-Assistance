@@ -50,6 +50,16 @@ const timetableSchema = new mongoose.Schema(
       type: String,
       required: true
     },
+    createdBy: {
+  type: mongoose.Schema.Types.ObjectId,
+  ref: "Admin",
+  required: true
+},
+
+isActive: {
+  type: Boolean,
+  default: true
+},
 
     faculty: String,
     room: String
