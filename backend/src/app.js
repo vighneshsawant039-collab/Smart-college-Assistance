@@ -10,6 +10,7 @@ import healthroutes from "./routes/health.route.js"
 import facultyRoutes from "./routes/faculty.route.js";
 import timetableRoutes from "./routes/timetable.route.js";
 import attendanceRoutes from "./routes/attendance.route.js";
+import marksRoutes from "./routes/marks.route.js";
 
 const app = express();
 
@@ -30,6 +31,9 @@ app.use("/api/admin/faculty", facultyRoutes);
 app.use("/api/timetable", timetableRoutes);
 
 app.use("/api/attendance", attendanceRoutes);
+
+app.use("/api/marks", marksRoutes);
+
 app.get("/", (req , res) => {
     res.send("application running succesfull");
 });

@@ -32,10 +32,15 @@ const adminSchema = new mongoose.Schema(
       default: "admin"
     },
 
+
     isActive: {
       type: Boolean,
       default: true
-    }
+    },
+    department: {
+      type: String,
+      trim: true
+    },
   },
   { timestamps: true }
 );
